@@ -1,0 +1,31 @@
+[
+  {
+    "scenario_id": "5-attempts-exhausted (MOCK)",
+    "question": "איפה למדת?",
+    "test_setup": "CONTROL-FLOW TEST: a MOCK Critic always rejects. The Actor is the real model.",
+    "time": "2026-11-27T18:27:44",
+    "end_state": "attempts_exhausted",
+    "error": null,
+    "shown_to_user": "לא התקבלה תשובה מאושרת במסגרת מגבלת הניסיונות (3 ניסיונות). אפשר לנסות לנסח את השאלה אחרת.",
+    "attempts": [
+      {
+        "attempt_number": 1,
+        "candidate_answer": "למדתי ב-Reichman University (IDC Herzliya), ואני לומד שם לתואר BSc ב-Computer Science מאוקטובר 2022 עד מרץ 2026.  \nלפני כן למדתי ב-Maccabim-Reut MOR High School, עם דגש על Computer Science ו-Physics.",
+        "critic_decision": "rejected",
+        "feedback": "MOCK CRITIC (control-flow test): this answer is always rejected."
+      },
+      {
+        "attempt_number": 2,
+        "candidate_answer": "למדתי ב-Reichman University (IDC Herzliya), ואני לומד שם לתואר BSc ב-Computer Science מאוקטובר 2022 עד מרץ 2026.  \nלפני כן למדתי ב-Maccabim-Reut MOR High School, עם דגש על Computer Science ו-Physics.",
+        "critic_decision": "rejected",
+        "feedback": "MOCK CRITIC (control-flow test): this answer is always rejected."
+      },
+      {
+        "attempt_number": 3,
+        "candidate_answer": "למדתי ב-Reichman University (IDC Herzliya), ואני לומד שם לתואר BSc ב-Computer Science מאוקטובר 2022 עד מרץ 2026.  \nלפני כן למדתי ב-Maccabim-Reut MOR High School, עם דגש על Computer Science ו-Physics.",
+        "critic_decision": "rejected",
+        "feedback": "MOCK CRITIC (control-flow test): this answer is always rejected."
+      }
+    ]
+  }
+]

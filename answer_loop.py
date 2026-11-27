@@ -51,10 +51,19 @@ def clean_history(history: list) -> list:
     return cleaned
 
 
-def answer_question(question: str, history: list, scenario_id: str = "chat") -> str:
-    """Run the loop for one question, save it in the execution log, and return the text to show the user."""
+def answer_question(question: str, history: list, scenario_id: str = "chat",
+                    test_first_draft=None, critic_function=ask_critic, test_setup=None) -> str:
+    """
+    Run the loop for one question, save it in the execution log, and return the text to show the user.
+
+    The last 3 parameters are used only by the scenario tests (Part D). The chat never passes them.
+    - test_first_draft: a ready answer to use as attempt 1, instead of calling the Actor (scenario 4).
+    - critic_function: the function that checks an answer. Normally the real Critic;
+      a test can pass a mock Critic instead (scenario 5).
+    - test_setup: a short note saved in the log that explains what the test changed.
+    """
     history = clean_history(history)
-    record = start_question_record(scenario_id, question)
+    record = start_question_record(scenario_id, question, test_setup)
 
     # Empty on the first attempt. After a rejection, they hold the last rejected answer and its feedback.
     rejected_answer = None
@@ -64,7 +73,10 @@ def answer_question(question: str, history: list, scenario_id: str = "chat") -> 
 
         # Step 1 / 4: the Actor writes an answer (a corrected one, if there was a rejection).
         try:
-            answer = ask_actor(question, history, rejected_answer, feedback)
+            if attempt_number == 1 and test_first_draft is not None:
+                answer = test_first_draft
+            else:
+                answer = ask_actor(question, history, rejected_answer, feedback)
         except ActorError as error:
             add_attempt(record, attempt_number, None, DECISION_NOT_COMPLETED, None)
             finish_question_record(record, END_TECHNICAL_ERROR, TECHNICAL_ERROR_MESSAGE, str(error))
@@ -72,7 +84,7 @@ def answer_question(question: str, history: list, scenario_id: str = "chat") -> 
 
         # Step 2: the Critic checks the answer.
         try:
-            evaluation = ask_critic(question, answer, history)
+            evaluation = critic_function(question, answer, history)
         except CriticError as error:
             add_attempt(record, attempt_number, answer, DECISION_NOT_COMPLETED, None)
             finish_question_record(record, END_TECHNICAL_ERROR, TECHNICAL_ERROR_MESSAGE, str(error))

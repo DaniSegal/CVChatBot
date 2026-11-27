@@ -4,6 +4,7 @@ The execution log (Part C - "יומן ביצוע"). Saved as a JSON file: logs/e
 For every question we save:
 - scenario_id, question, end_state (approved / attempts_exhausted / technical_error),
   error (the reason, only on a technical error) and shown_to_user (the text the user saw).
+- test_setup: only in the scenario tests, a note that explains what the test changed.
 For every attempt we save:
 - attempt_number, candidate_answer, critic_decision and feedback.
 
@@ -29,11 +30,18 @@ DECISION_REJECTED = "rejected"
 DECISION_NOT_COMPLETED = "evaluation_not_completed"
 
 
-def start_question_record(scenario_id: str, question: str) -> dict:
-    """Create a new, empty record for one user question."""
+def set_log_file(file_path: str) -> None:
+    """Write the next records to a different file. Used by the scenario tests (Part D)."""
+    global LOG_FILE
+    LOG_FILE = file_path
+
+
+def start_question_record(scenario_id: str, question: str, test_setup=None) -> dict:
+    """Create a new, empty record for one user question. test_setup is a note, only for tests."""
     return {
         "scenario_id": scenario_id,
         "question": question,
+        "test_setup": test_setup,
         "time": datetime.now().isoformat(timespec="seconds"),
         "end_state": None,
         "error": None,
