@@ -19,9 +19,15 @@ fall-detection product for elderly care -> Commcrete (2024-present).
 WHAT DANIEL DOES AT COMMCRETE
 Commcrete builds compact satellite communication devices that let field and defense teams send
 messages, locations and files from anywhere, without depending on cellular networks. Daniel leads the
-software team that builds all the applications people use to operate these devices - on Windows PCs,
-on Android phones and tablets, and inside the digital mapping systems that military teams already use -
-as well as internal tools for tracking and testing the company's devices. He works with the hardware
+software team that builds all the applications people use to operate these devices, as well as internal
+tools for tracking and testing the company's devices. The applications come in two kinds:
+- PC4I: a standalone system for Windows PCs, made of a server program and client programs.
+- Plugins (add-ons) for TAK - called ATAK on Android and WinTAK on Windows. TAK is a map app that many
+  military teams already use to see where their team members are and to coordinate their work. The
+  plugins add a new user interface to TAK, fully designed and developed by Daniel's team, that connects
+  TAK's map and location features with Commcrete's satellite communication, through the device. This
+  way, teams can use the Commcrete devices inside a tool they already know.
+He works with the hardware
 and firmware engineers on how the apps talk to the devices, plans the software roadmap and releases,
 manages relationships with external partners, and coordinates with senior leadership.
 Main accomplishments:
