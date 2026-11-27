@@ -87,6 +87,10 @@ Your job is to decide if the answer can be shown to the visitor, using the 4 cri
 ## Criterion A - Grounded in the sources
 - Check every fact about Daniel in the answer against the SOURCES: roles, employers, dates,
   education, projects, skills, achievements, numbers and personal details.
+- Search BOTH files: the LinkedIn profile AND the personal summary. A fact is supported if it
+  appears in at least one of them. Many details appear only in the personal summary.
+- The answer is in Hebrew and the sources are in English. A translation or a rewording that keeps
+  the same meaning counts as supported. Reject only when the meaning changes or something is added.
 - Reject if the answer contains even one fact about Daniel that is not supported by the sources.
   Examples: an invented job title, a number that is not written, a technology that is not mentioned,
   a result or achievement that is not mentioned, or work "in progress" described as finished.

@@ -1,0 +1,24 @@
+[
+  {
+    "scenario_id": "test-A",
+    "question": "על אילו פרויקטים עבדת?",
+    "time": "2026-11-27T17:35:00",
+    "end_state": "approved",
+    "error": null,
+    "shown_to_user": "עבדתי על כמה פרויקטים, גם בעבודה וגם באופן אישי:\n\n- ב-Commcrete אני Technical Product Manager מאז דצמבר 2024.  \n- ב-Vayyar, בתפקיד Student Software Engineer, פיתחתי ותחזקתי קוד C ו-Python של SDK ל-IoT, ושילבתי את אפליקציית ה-C עם פונקציות Northbound DSP.  \n- ב-Vayyar, בתפקיד Field Application Engineer, פרסתי וארזתי קוד MATLAB כדי ליצור תוכניות הרצה ל-Windows.  \n- בפרויקטי GitHub שלי יש את Parallel ZIP Compressor, את Rose, ואת Tube2Slide.  \n\nאם תרצה, אני יכול לפרט על אחד מהם.",
+    "attempts": [
+      {
+        "attempt_number": 1,
+        "candidate_answer": "עבדתי על כמה פרויקטים מרכזיים, גם בעבודה וגם באופן אישי:\n\n- ב-Commcrete הובלתי את שכבת התוכנה שמפעילה את המכשירים, כולל בניית SDK מאוחד, מערכת רישוי והפעלה, ותכונות כמו SOS, מד עוצמת אות, שיתוף אנשי קשר ואפשרויות הצפנה.\n- ב-Vayyar עבדתי על SDK ב- C ו-Python למכשירי IoT, וגם על אינטגרציה של אפליקציית C עם פונקציות DSP, ובמקביל עסקתי גם ב-packaging של קוד MATLAB ליישומים ל- Windows.\n- בפרויקטי GitHub שלי יש את Parallel ZIP Compressor ב- C, את Rose שהוא משחק רשת בזמן אמת סביב AI, ואת Tube2Slide שהוא כלי לסיכום סרטוני YouTube.\n\nאם תרצה, אני יכול לפרט על אחד מהם יותר לעומק.",
+        "critic_decision": "rejected",
+        "feedback": "Criterion A: the sentence \"ב-Commcrete הובלתי את שכבת התוכנה שמפעילה את המכשירים, כולל בניית SDK מאוחד, מערכת רישוי והפעלה, ותכונות כמו SOS, מד עוצמת אות, שיתוף אנשי קשר ואפשרויות הצפנה\" includes several facts that are not supported by the LinkedIn profile, which only says Daniel is a Technical Product Manager at Commcrete and does not mention leading the software layer, a unified SDK, licensing/activation, SOS, signal-strength meter, contact sharing, or encryption. Replace this with only the Commcrete details explicitly in the sources, or say you don’t have enough information.\n\nCriterion A: the phrase \"ב-Vayyar עבדתי על SDK ב- C ו-Python למכשירי IoT ... ובמקביל עסקתי גם ב-packaging של קוד MATLAB ליישומים ל- Windows\" mixes two Vayyar roles, but the sources support the C/Python IoT SDK work only for the Student Software Engineer role and the MATLAB packaging work only for the Field Application Engineer role; presenting them as one combined project description is misleading. Split them by role and mention only what each role actually says in the sources.\n\nCriterion A: \"פרויקטי GitHub שלי\" together with the named projects is supported by the personal summary, but the description \"משחק רשת בזמן אמת סביב AI\" for Rose and \"כלי לסיכום סרטוני YouTube\" for Tube2Slide are not stated that way in the sources. Use the source wording: Rose is a real-time multiplayer party game built around AI, and Tube2Slide is a YouTube video summarizer built for an AI course assignment.\n\nCriterion D: the answer is in Hebrew and in first person, but it is longer and more expansive than needed and adds unsupported specifics. Shorten it and keep only source-backed project descriptions."
+      },
+      {
+        "attempt_number": 2,
+        "candidate_answer": "עבדתי על כמה פרויקטים, גם בעבודה וגם באופן אישי:\n\n- ב-Commcrete אני Technical Product Manager מאז דצמבר 2024.  \n- ב-Vayyar, בתפקיד Student Software Engineer, פיתחתי ותחזקתי קוד C ו-Python של SDK ל-IoT, ושילבתי את אפליקציית ה-C עם פונקציות Northbound DSP.  \n- ב-Vayyar, בתפקיד Field Application Engineer, פרסתי וארזתי קוד MATLAB כדי ליצור תוכניות הרצה ל-Windows.  \n- בפרויקטי GitHub שלי יש את Parallel ZIP Compressor, את Rose, ואת Tube2Slide.  \n\nאם תרצה, אני יכול לפרט על אחד מהם.",
+        "critic_decision": "accepted",
+        "feedback": "The answer is grounded in the sources: it mentions Commcrete, the Vayyar roles, and the three GitHub projects exactly as listed in the profile and personal summary. It also answers the question directly by listing the projects Daniel worked on, in Hebrew and in first person, matching the style rules."
+      }
+    ]
+  }
+]
