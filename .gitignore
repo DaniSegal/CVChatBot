@@ -7,3 +7,7 @@ __pycache__/
 
 # Personal files that are not part of the submission
 not_for_submission/
+
+# Claude Code settings (local tools, not part of the submission)
+.claude/
+CLAUDE.md
