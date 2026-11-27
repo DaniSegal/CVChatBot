@@ -1,0 +1,9 @@
+# Secret keys - never upload
+.env
+
+# Python environment and cache
+.venv/
+__pycache__/
+
+# Personal files that are not part of the submission
+not_for_submission/

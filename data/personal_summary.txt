@@ -1,0 +1,66 @@
+PERSONAL SUMMARY - DANIEL SEGAL
+(Background source for the "Personal Chat" assignment. Real profile; complements linkedin_profile.txt.)
+
+AT A GLANCE
+Daniel Segal, 28, lives in Ra'anana, Israel. BSc in Computer Science, Reichman University (2022-2026).
+Technical Product Manager and Applications Team Lead at Commcrete Technologies since December 2024.
+Hebrew (native), English (full professional). Works across hands-on engineering (C, Python) and
+product/people leadership. The common thread in his career: building the software layer that lets
+people actually use complex hardware - radar sensors at Vayyar, satellite terminals at Commcrete.
+
+CAREER PATH IN BRIEF
+Senior branch manager, Maccabi Tzair youth movement (2016-2017) -> Product Manager, Israeli Military
+Intelligence (2017-2020): built and led teams for development, procurement and assimilation of
+electro-optical and weapon systems; received the Directorate Creative Award -> Regional customer
+relations manager, SWE (2021) -> Vayyar Imaging (2021-2024): presale Field Application Engineer for
+automotive in-cabin radar, then Student Software Engineer on the C/Python IoT SDK for Vayyar's
+fall-detection product for elderly care -> Commcrete (2024-present).
+
+WHAT DANIEL DOES AT COMMCRETE
+Commcrete builds compact satellite communication devices that let field and defense teams send
+messages, locations and files from anywhere, without depending on cellular networks. Daniel leads the
+software team that builds all the applications people use to operate these devices - on Windows PCs,
+on Android phones and tablets, and inside the digital mapping systems that military teams already use -
+as well as internal tools for tracking and testing the company's devices. He works with the hardware
+and firmware engineers on how the apps talk to the devices, plans the software roadmap and releases,
+manages relationships with external partners, and coordinates with senior leadership.
+Main accomplishments:
+- One shared foundation for all apps: created a unified SDK - a single software library that handles
+  all communication between the apps and the devices - and is moving the company's end-user apps onto
+  it, so they share one tested foundation instead of each handling the devices on its own. The same
+  SDK also lets customers and partners connect their own systems to Commcrete devices.
+- Software licensing: designing a licensing and activation system so the apps run only with a valid
+  license, including activation without an internet connection.
+- Product and releases: builds the team's yearly roadmap, plans releases, and drove user-facing features
+  such as emergency SOS alerts, a signal-strength meter, contact sharing and encryption options.
+- Real-world performance: measured how fast images and files actually travel over the satellite link
+  and turned the results into simple guidance for the sales team.
+- AI adoption: administers the company's Claude AI plan and wrote an AI security and privacy brief
+  for leadership.
+
+TOP GITHUB PROJECTS (github.com/DaniSegal)
+1. Parallel ZIP Compressor (C) - A multithreaded file-compression tool built for memory-limited embedded
+   systems; his first, self-taught dive into multithreading. It splits compression work (RLE) across all
+   available CPU cores, maps each file into memory and processes files one at a time to save memory,
+   and uses locks and condition variables so the output stays in the original order. The README
+   explains a deliberate trade-off: repeated characters that cross a chunk boundary are not merged,
+   to keep the tool fast and simple.
+2. Rose (2024; Python, JavaScript, Firebase) - A real-time multiplayer party game built around AI. In
+   its main game, Photo Hunt, an AI model (OpenAI GPT-4o) picks a random everyday household item and
+   players race to photograph it with their camera; the AI then looks at each photo and decides whether
+   the item is really in it, and the first verified photo wins. Players sign up with a name and picture,
+   meet in a shared waiting room, and see the winner announced live on everyone's screen (synced through
+   Firebase's real-time database and cloud storage). Rose also includes a Face Swap mini-game that uses
+   an AI image service to put players' faces onto famous movie scenes and lets players vote, plus a
+   voice-recording feature. It started as a Python webcam prototype and grew into a web app.
+3. Tube2Slide (Python) - A YouTube video summarizer built for an AI course assignment. It uses OCR
+   (reading text from video frames) to extract on-screen subtitles and generate concise summaries.
+
+CURRENT STUDIES
+Taking a university course on AI systems and AI agents; this personal-chat project is part of it.
+
+SKILLS
+Programming: C, Python (incl. PySide6 desktop apps), multithreaded development, GNU Make, Git, Windows
+batch scripting, Inno Setup (Windows installers), MATLAB. Domain: TAK mapping/command-and-control
+ecosystem (ATAK, WinTAK). Professional: product management, field support and customer service,
+written communication, self-directed learning.

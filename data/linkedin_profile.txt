@@ -1,0 +1,61 @@
+LINKEDIN PROFILE - DANIEL SEGAL
+(Exported from LinkedIn: www.linkedin.com/in/-danielsegal. Real profile.)
+
+HEADLINE
+Technical Product Manager @ Commcrete
+Location: Center District, Israel
+
+SUMMARY
+I am a Technical Product Manager & Team Lead and a former Software Engineer experienced in creating
+systems and applications across multiple domains. Passionate about software development and creative
+problem-solving.
+
+EXPERIENCE
+
+Commcrete - Technical Product Manager
+December 2024 - Present
+
+Vayyar Imaging (3 years)
+  Student Software Engineer - October 2022 - October 2024 (2 years 1 month), Israel
+  - Developed and maintained a C & Python codebase of an IoT Device SDK package, enabling global tech
+    companies to integrate with Vayyar's radar-based fall-alarm detection technology for elderly care.
+  - Integrated the SDK's main C application with embedded Northbound DSP functions to ensure reliable
+    interaction with the DSP algorithms.
+  - Coordinated between Vayyar's China Field Application Engineering team and the Israel R&D teams,
+    bridging communication and development efforts.
+  Skills: C, Python, Git, Software Development, Self-directed Learning, Customer Service,
+  Written Communication.
+
+  Field Application Engineer (presale) - November 2021 - October 2022 (1 year), Israel
+  - Deployed and packaged MATLAB source code to create plug-and-play, Windows-supported executable
+    programs, enabling automotive customers to operate Vayyar's sensors and algorithms for in-cabin
+    sensing.
+  - Conducted field experiments, live demos and provided customer technical support for automotive
+    radar-based in-cabin sensing modules, utilizing the custom software I packaged.
+  Skills: Inno Setup, Windows Batch Scripting, Git, Field Support, Customer Service, Self-directed
+  Learning, Written Communication, English, MATLAB.
+
+SWE - Sharon Water Engineering - Regional Customer Relations Manager, Greater Area Tel-Aviv
+January 2021 - November 2021 (11 months), Tel Aviv District, Israel
+
+Israeli Military Intelligence - Product Manager
+November 2017 - September 2020 (2 years 11 months)
+  - Assembled and led teams who specialize in development, procurement and assimilation of
+    electro-optical and weapon systems.
+  - Launched dozens of integrations and technological-operational solutions into operational use.
+
+Maccabi Tzair Israel Youth Movement - Senior Branch Manager
+September 2016 - August 2017 (1 year), Israel
+
+EDUCATION
+Reichman University (IDC Herzliya) - Bachelor of Science (BS), Computer Science, October 2022 - March 2026
+Maccabim-Reut MOR High School - Emphasis in Computer Science and Physics, September 2012 - July 2016
+
+TOP SKILLS
+Multithreading, Multithreaded Development, GNU Make
+
+LANGUAGES
+Hebrew (Native or Bilingual), English (Full Professional)
+
+HONORS & AWARDS
+Directorate Creative Award
