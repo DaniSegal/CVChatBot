@@ -11,3 +11,6 @@ not_for_submission/
 # Claude Code settings (local tools, not part of the submission)
 .claude/
 CLAUDE.md
+
+# Temporary lock files that Word creates while a document is open
+~$*

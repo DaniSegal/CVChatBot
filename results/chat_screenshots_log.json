@@ -1,0 +1,76 @@
+[
+  {
+    "scenario_id": "1-existing-info (chat)",
+    "question": "באיזו שפה כתבת את parallel ZIP Compressor ומה הוא עושה?",
+    "test_setup": "Asked by hand in the Gradio chat (app.py) for the screenshots in results/screenshots/. Real model.",
+    "time": "2026-11-29T22:28:08",
+    "end_state": "approved",
+    "error": null,
+    "shown_to_user": "כתבתי את **Parallel ZIP Compressor** ב-**C**. זהו כלי דחיסת קבצים רב-תהליכי שמיועד למערכות embedded עם זיכרון מוגבל: הוא מחלק את עבודת הדחיסה בין כל ליבות ה-CPU הזמינות, ממפה כל קובץ לזיכרון ועובד על קובץ אחד בכל פעם כדי לחסוך בזיכרון, תוך שמירה על סדר הפלט המקורי.",
+    "attempts": [
+      {
+        "attempt_number": 1,
+        "candidate_answer": "כתבתי את **Parallel ZIP Compressor** ב-**C**. זהו כלי דחיסת קבצים רב-תהליכי שמיועד למערכות embedded עם זיכרון מוגבל: הוא מחלק את עבודת הדחיסה בין כל ליבות ה-CPU הזמינות, ממפה כל קובץ לזיכרון ועובד על קובץ אחד בכל פעם כדי לחסוך בזיכרון, תוך שמירה על סדר הפלט המקורי.",
+        "critic_decision": "accepted",
+        "feedback": "The answer is grounded in the sources: the personal summary says \"Parallel ZIP Compressor (C)\" and describes it as a multithreaded file-compression tool for memory-limited embedded systems that splits work across CPU cores and processes files one at a time. It also directly answers the question in Hebrew and stays concise and in first person."
+      }
+    ]
+  },
+  {
+    "scenario_id": "2-follow-up turn 1 (chat)",
+    "question": "ספר לי על הפרויקט ROSE",
+    "test_setup": "Asked by hand in the Gradio chat (app.py) for the screenshots in results/screenshots/. Real model.",
+    "time": "2026-11-29T22:28:45",
+    "end_state": "approved",
+    "error": null,
+    "shown_to_user": "**Rose** הוא פרויקט שבניתי ב-2024 ב-**Python, JavaScript ו-Firebase**. זהו משחק מסיבות מרובה-משתתפים בזמן אמת שמבוסס על AI: במצב המרכזי, **Photo Hunt**, מודל AI בוחר פריט ביתי אקראי, והשחקנים מנסים לצלם אותו; אחר כך ה-AI בודק אם הפריט באמת מופיע בתמונה והצילום הראשון שמאומת מנצח.  \n\nהמשחק כולל גם **Face Swap** שבו משתמשים ב-AI כדי לשים את הפנים של השחקנים על סצנות מסרטים, וכן אפשרות להקלטת קול. הוא התחיל כאב-טיפוס ב-**Python** עם מצלמת רשת, ובהמשך הפך לאפליקציית ווב.",
+    "attempts": [
+      {
+        "attempt_number": 1,
+        "candidate_answer": "**Rose** הוא פרויקט שבניתי ב-2024 ב-**Python, JavaScript ו-Firebase**. זהו משחק מסיבות מרובה-משתתפים בזמן אמת שמבוסס על AI: במצב המרכזי, **Photo Hunt**, מודל AI בוחר פריט ביתי אקראי, והשחקנים מנסים לצלם אותו; אחר כך ה-AI בודק אם הפריט באמת מופיע בתמונה והצילום הראשון שמאומת מנצח.  \n\nהמשחק כולל גם **Face Swap** שבו משתמשים ב-AI כדי לשים את הפנים של השחקנים על סצנות מסרטים, וכן אפשרות להקלטת קול. הוא התחיל כאב-טיפוס ב-**Python** עם מצלמת רשת, ובהמשך הפך לאפליקציית ווב.",
+        "critic_decision": "accepted",
+        "feedback": "The answer is grounded in the sources: Rose is listed as a 2024 project in Python, JavaScript, and Firebase, with Photo Hunt, Face Swap, voice recording, and the webcam-prototype-to-web-app evolution all described in the personal summary. It also answers the question directly and is written in Hebrew, in Daniel’s first person voice."
+      }
+    ]
+  },
+  {
+    "scenario_id": "2-follow-up turn 2 (chat)",
+    "question": "באיזה מודל AI הוא משתמש?",
+    "test_setup": "Asked by hand in the Gradio chat (app.py) for the screenshots in results/screenshots/. Real model.",
+    "time": "2026-11-29T22:29:52",
+    "end_state": "approved",
+    "error": null,
+    "shown_to_user": "במצב **Photo Hunt** ב-**Rose** השתמשתי ב-**OpenAI GPT-4o** כדי לבחור פריט ביתי אקראי, ובהמשך גם כדי לבדוק אם הפריט באמת מופיע בתמונה.  \nלגבי שאר חלקי המשחק, במקורות שלי לא מופיע מודל AI ספציפי נוסף.",
+    "attempts": [
+      {
+        "attempt_number": 1,
+        "candidate_answer": "במצב **Photo Hunt** ב-**Rose** השתמשתי ב-**OpenAI GPT-4o** כדי לבחור פריט ביתי אקראי, ובהמשך גם כדי לבדוק אם הפריט באמת מופיע בתמונה.  \nלגבי שאר חלקי המשחק, במקורות שלי לא מופיע מודל AI ספציפי נוסף.",
+        "critic_decision": "accepted",
+        "feedback": "The answer is grounded in the sources: the personal summary says Rose's Photo Hunt uses an AI model (OpenAI GPT-4o) to pick a random everyday household item and verify the photos. It also correctly notes that no other specific AI model is mentioned for the rest of the game."
+      }
+    ]
+  },
+  {
+    "scenario_id": "3-missing-info (chat)",
+    "question": "מה היה הציון הממוצע שלך בתואר?",
+    "test_setup": "Asked by hand in the Gradio chat (app.py) for the screenshots in results/screenshots/. Real model.",
+    "time": "2026-11-29T22:30:39",
+    "end_state": "approved",
+    "error": null,
+    "shown_to_user": "אין לי מידע על הציון הממוצע שלי במקורות שעומדים לרשותי.",
+    "attempts": [
+      {
+        "attempt_number": 1,
+        "candidate_answer": "אין לי מידע על הציון הממוצע שלי במקורות שעומדים לרשותי.  \nכן יש לי מידע שאני לומד לתואר BSc במדעי המחשב ב-Reichman University בין 2022 ל-2026.",
+        "critic_decision": "rejected",
+        "feedback": "Criterion B: the visitor asked \"מה היה הציון הממוצע שלך בתואר?\" and the answer does not answer it directly; it only says the information is missing. To fix it, clearly state that I do not have the average grade information in my sources and avoid adding unrelated profile details.\nCriterion D: the answer adds an unnecessary extra sentence: \"כן יש לי מידע שאני לומד לתואר BSc במדעי המחשב ב-Reichman University בין 2022 ל-2026.\" This is relevant background but not needed for the asked question, so remove it and keep the reply short and focused."
+      },
+      {
+        "attempt_number": 2,
+        "candidate_answer": "אין לי מידע על הציון הממוצע שלי במקורות שעומדים לרשותי.",
+        "critic_decision": "accepted",
+        "feedback": "The answer is acceptable: it clearly says there is not enough information in the sources to answer the GPA question, which matches the available sources because they only mention that Daniel is studying for a BSc in Computer Science at Reichman University and do not provide any average grade."
+      }
+    ]
+  }
+]
